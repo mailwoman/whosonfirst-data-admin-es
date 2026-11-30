@@ -45,6 +45,12 @@
     "lbl:longitude":-2.950816,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101748167 name=\u041a\u043e\u0440\u0438\u0441\u043d\u0438\u043a:\u0421\u043b\u0430\u0432\u0435\u043d \u041a\u043e\u0441\u0430\u043d\u043e\u0432\u0438\u045b/\u041c\u0435\u043b\u0438\u0459\u0430 language=srp privateuse=variant: \"This Serbian row is a Wikipedia user-page title ('User:Slaven Kosanovi\u0107/Melilla'), not a name.\"",
+            "property":"name:srp_x_variant"
+        }
+    ],
     "mps:latitude":35.291354,
     "mps:longitude":-2.950816,
     "mz:hierarchy_label":1,
@@ -412,9 +418,6 @@
     "name:srp_x_preferred":[
         "\u041c\u0435\u043b\u0438\u0459\u0430"
     ],
-    "name:srp_x_variant":[
-        "\u041a\u043e\u0440\u0438\u0441\u043d\u0438\u043a:\u0421\u043b\u0430\u0432\u0435\u043d \u041a\u043e\u0441\u0430\u043d\u043e\u0432\u0438\u045b/\u041c\u0435\u043b\u0438\u0459\u0430"
-    ],
     "name:sun_x_preferred":[
         "M\u00e9lilya"
     ],
@@ -651,7 +654,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1696737120,
+    "wof:lastmodified":1796066469,
     "wof:name":"Melilla",
     "wof:parent_id":85682899,
     "wof:placetype":"locality",

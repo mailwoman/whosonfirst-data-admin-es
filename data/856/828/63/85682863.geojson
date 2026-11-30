@@ -46,6 +46,444 @@
     "lbl:latitude":39.893136,
     "lbl:longitude":-4.397037,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Autonome Gemeinschaft Kastilien-La Mancha', language='deu', privateuse='variant'): \"Autonome Gemeinschaft Kastilien-La Mancha\"",
+            "property":"name:deu_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Casteja-La Man\u00e7a', language='vec', privateuse='preferred'): \"Casteja-La Man\u00e7a\"",
+            "property":"name:vec_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castela-A Mancha', language='glg', privateuse='preferred'): \"Castela-A Mancha\"",
+            "property":"name:glg_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castela-Mancha', language='por', privateuse='preferred'): \"Castela-Mancha\"",
+            "property":"name:por_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castelha-La Mancha', language='oci', privateuse='preferred'): \"Castelha-La Mancha\"",
+            "property":"name:oci_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castella - la Manxa', language='cat', privateuse='preferred'): \"Castella - la Manxa\"",
+            "property":"name:cat_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castella-Manica', language='lat', privateuse='preferred'): \"Castella-Manica\"",
+            "property":"name:lat_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castella-la Manxa', language='cat', privateuse='variant'): \"Castella-la Manxa\"",
+            "property":"name:cat_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castiella-La Mancha', language='arg', privateuse='preferred'): \"Castiella-La Mancha\"",
+            "property":"name:arg_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castiella-La Mancha', language='ast', privateuse='preferred'): \"Castiella-La Mancha\"",
+            "property":"name:ast_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castigghia-La Mancia', language='scn', privateuse='preferred'): \"Castigghia-La Mancia\"",
+            "property":"name:scn_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castiglia-La Mancia', language='ita', privateuse='preferred'): \"Castiglia-La Mancia\"",
+            "property":"name:ita_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castija-La Mancha', language='pms', privateuse='preferred'): \"Castija-La Mancha\"",
+            "property":"name:pms_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castile-La Mancha', language='eng', privateuse='variant'): \"Castile-La Mancha\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castile-La Mancha', language='jav', privateuse='preferred'): \"Castile-La Mancha\"",
+            "property":"name:jav_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castile-La Mancha', language='mri', privateuse='preferred'): \"Castile-La Mancha\"",
+            "property":"name:mri_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castile-La Mancha', language='msa', privateuse='preferred'): \"Castile-La Mancha\"",
+            "property":"name:msa_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castile-La Mancha', language='sco', privateuse='preferred'): \"Castile-La Mancha\"",
+            "property":"name:sco_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castile-La Mancha', language='vie', privateuse='preferred'): \"Castile-La Mancha\"",
+            "property":"name:vie_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilia-La Mancha', language='ile', privateuse='preferred'): \"Castilia-La Mancha\"",
+            "property":"name:ile_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilia-La Mancha', language='ina', privateuse='preferred'): \"Castilia-La Mancha\"",
+            "property":"name:ina_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilia-La Mancha', language='ron', privateuse='preferred'): \"Castilia-La Mancha\"",
+            "property":"name:ron_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilia-La Manga', language='lfn', privateuse='preferred'): \"Castilia-La Manga\"",
+            "property":"name:lfn_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilia\u2013La Mancha', language='lld', privateuse='preferred'): \"Castilia\u2013La Mancha\"",
+            "property":"name:lld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castili\u00eb-La Mancha', language='lim', privateuse='preferred'): \"Castili\u00eb-La Mancha\"",
+            "property":"name:lim_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castili\u00eb-La Mancha', language='nld', privateuse='preferred'): \"Castili\u00eb-La Mancha\"",
+            "property":"name:nld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla-La Mancha', language='bos', privateuse='variant'): \"Castilla-La Mancha\"",
+            "property":"name:bos_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla-La Mancha', language='ceb', privateuse='preferred'): \"Castilla-La Mancha\"",
+            "property":"name:ceb_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla-La Mancha', language='cym', privateuse='preferred'): \"Castilla-La Mancha\"",
+            "property":"name:cym_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla-La Mancha', language='dan', privateuse='preferred'): \"Castilla-La Mancha\"",
+            "property":"name:dan_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla-La Mancha', language='ext', privateuse='preferred'): \"Castilla-La Mancha\"",
+            "property":"name:ext_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla-La Mancha', language='gla', privateuse='preferred'): \"Castilla-La Mancha\"",
+            "property":"name:gla_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla-La Mancha', language='gle', privateuse='preferred'): \"Castilla-La Mancha\"",
+            "property":"name:gle_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla-La Mancha', language='ind', privateuse='preferred'): \"Castilla-La Mancha\"",
+            "property":"name:ind_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla-La Mancha', language='nan', privateuse='preferred'): \"Castilla-La Mancha\"",
+            "property":"name:nan_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla-La Mancha', language='nno', privateuse='preferred'): \"Castilla-La Mancha\"",
+            "property":"name:nno_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla-La Mancha', language='nob', privateuse='preferred'): \"Castilla-La Mancha\"",
+            "property":"name:nob_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla-La Mancha', language='nov', privateuse='preferred'): \"Castilla-La Mancha\"",
+            "property":"name:nov_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla-La Mancha', language='spa', privateuse='preferred'): \"Castilla-La Mancha\"",
+            "property":"name:spa_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla-La Mancha', language='sqi', privateuse='preferred'): \"Castilla-La Mancha\"",
+            "property":"name:sqi_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla-La Mancha', language='tgl', privateuse='preferred'): \"Castilla-La Mancha\"",
+            "property":"name:tgl_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla-La Mancha', language='uzb', privateuse='preferred'): \"Castilla-La Mancha\"",
+            "property":"name:uzb_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla-La Mancha', language='war', privateuse='preferred'): \"Castilla-La Mancha\"",
+            "property":"name:war_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla\u2013La Mancha', language='est', privateuse='preferred'): \"Castilla\u2013La Mancha\"",
+            "property":"name:est_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilla\u2013La Mancha', language='swa', privateuse='preferred'): \"Castilla\u2013La Mancha\"",
+            "property":"name:swa_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castille-La Manche', language='fra', privateuse='preferred'): \"Castille-La Manche\"",
+            "property":"name:fra_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castille-La Manche', language='hat', privateuse='preferred'): \"Castille-La Manche\"",
+            "property":"name:hat_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castill\u0101n-La Mancha', language='nah', privateuse='preferred'): \"Castill\u0101n-La Mancha\"",
+            "property":"name:nah_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Castilye-La Mange', language='frp', privateuse='preferred'): \"Castilye-La Mange\"",
+            "property":"name:frp_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Cast\u00ecllia-La Mancha', language='srd', privateuse='preferred'): \"Cast\u00ecllia-La Mancha\"",
+            "property":"name:srd_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Gaztela-Mantxa', language='eus', privateuse='preferred'): \"Gaztela-Mantxa\"",
+            "property":"name:eus_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastiilien-La Mancha', language='frr', privateuse='preferred'): \"Kastiilien-La Mancha\"",
+            "property":"name:frr_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastil-La Mancha', language='cor', privateuse='preferred'): \"Kastil-La Mancha\"",
+            "property":"name:cor_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastilha-La Mancha', language='bre', privateuse='preferred'): \"Kastilha-La Mancha\"",
+            "property":"name:bre_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastilia- La Mancha', language='fin', privateuse='preferred'): \"Kastilia- La Mancha\"",
+            "property":"name:fin_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastilia-La Mancha', language='fin', privateuse='variant'): \"Kastilia-La Mancha\"",
+            "property":"name:fin_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastilia-La Mancha', language='ido', privateuse='preferred'): \"Kastilia-La Mancha\"",
+            "property":"name:ido_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastilie \u2013 La Mancha', language='ces', privateuse='variant'): \"Kastilie \u2013 La Mancha\"",
+            "property":"name:ces_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastilien-La Mancha', language='deu', privateuse='preferred'): \"Kastilien-La Mancha\"",
+            "property":"name:deu_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastilien-La Mancha', language='ltz', privateuse='preferred'): \"Kastilien-La Mancha\"",
+            "property":"name:ltz_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastilien-La Mancha', language='swe', privateuse='preferred'): \"Kastilien-La Mancha\"",
+            "property":"name:swe_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastilija ir La Man\u010da', language='lit', privateuse='preferred'): \"Kastilija ir La Man\u010da\"",
+            "property":"name:lit_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastilio-Man\u0109o', language='epo', privateuse='preferred'): \"Kastilio-Man\u0109o\"",
+            "property":"name:epo_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastiliya \u2013 La-Man\u00e7a', language='aze', privateuse='variant'): \"Kastiliya \u2013 La-Man\u00e7a\"",
+            "property":"name:aze_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastiliya-La-Man\u00e7a', language='crh', privateuse='preferred'): \"Kastiliya-La-Man\u00e7a\"",
+            "property":"name:crh_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastilja-La Mancha', language='hrv', privateuse='preferred'): \"Kastilja-La Mancha\"",
+            "property":"name:hrv_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastilja-La Mancha', language='mlt', privateuse='preferred'): \"Kastilja-La Mancha\"",
+            "property":"name:mlt_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastilla Manchapas', language='que', privateuse='preferred'): \"Kastilla Manchapas\"",
+            "property":"name:que_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastilya-La Mancha', language='diq', privateuse='preferred'): \"Kastilya-La Mancha\"",
+            "property":"name:diq_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastilya-La Mancha', language='krj', privateuse='preferred'): \"Kastilya-La Mancha\"",
+            "property":"name:krj_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastilya-La Mancha', language='tur', privateuse='preferred'): \"Kastilya-La Mancha\"",
+            "property":"name:tur_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastil\u00eda-La Mancha', language='isl', privateuse='preferred'): \"Kastil\u00eda-La Mancha\"",
+            "property":"name:isl_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastiya-La Mancha', language='lad', privateuse='preferred'): \"Kastiya-La Mancha\"",
+            "property":"name:lad_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastylia-La Mancha', language='pol', privateuse='preferred'): \"Kastylia-La Mancha\"",
+            "property":"name:pol_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kastylje-La Mancha', language='fry', privateuse='variant'): \"Kastylje-La Mancha\"",
+            "property":"name:fry_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kast\u012blija-Laman\u010da', language='lav', privateuse='preferred'): \"Kast\u012blija-Laman\u010da\"",
+            "property":"name:lav_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kaszt\u00edlia-La Mancha', language='hun', privateuse='preferred'): \"Kaszt\u00edlia-La Mancha\"",
+            "property":"name:hun_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='Kategorija:Kastilja-Man\u010da', language='slv', privateuse='preferred'): \"Kategorija:Kastilja-Man\u010da\"",
+            "property":"name:slv_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u039a\u03b1\u03c3\u03c4\u03af\u03bb\u03bb\u03b7-\u039b\u03b1 \u039c\u03ac\u03bd\u03c4\u03c3\u03b1', language='ell', privateuse='preferred'): \"\u039a\u03b1\u03c3\u03c4\u03af\u03bb\u03bb\u03b7-\u039b\u03b1 \u039c\u03ac\u03bd\u03c4\u03c3\u03b1\"",
+            "property":"name:ell_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u041a\u0430\u0441\u0442\u0438\u043b\u0438 \u2014 \u041b\u0430-\u041c\u0430\u043d\u0447\u00e6', language='oss', privateuse='preferred'): \"\u041a\u0430\u0441\u0442\u0438\u043b\u0438 \u2014 \u041b\u0430-\u041c\u0430\u043d\u0447\u00e6\"",
+            "property":"name:oss_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u041a\u0430\u0441\u0442\u0438\u043b\u0438-\u041b\u0430 \u041c\u0430\u043d\u0447\u0430', language='mon', privateuse='preferred'): \"\u041a\u0430\u0441\u0442\u0438\u043b\u0438-\u041b\u0430 \u041c\u0430\u043d\u0447\u0430\"",
+            "property":"name:mon_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u041a\u0430\u0441\u0442\u0438\u043b\u0438\u044f - \u041b\u0430 \u041c\u0430\u043d\u0447\u0430', language='bul', privateuse='preferred'): \"\u041a\u0430\u0441\u0442\u0438\u043b\u0438\u044f - \u041b\u0430 \u041c\u0430\u043d\u0447\u0430\"",
+            "property":"name:bul_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u041a\u0430\u0441\u0442\u0438\u043b\u0438\u044f \u2014 \u041b\u0430-\u041c\u0430\u043d\u0447\u0430', language='kaz', privateuse='preferred'): \"\u041a\u0430\u0441\u0442\u0438\u043b\u0438\u044f \u2014 \u041b\u0430-\u041c\u0430\u043d\u0447\u0430\"",
+            "property":"name:kaz_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u041a\u0430\u0441\u0442\u0438\u043b\u0438\u044f \u2014 \u041b\u0430-\u041c\u0430\u043d\u0447\u0430', language='rus', privateuse='variant'): \"\u041a\u0430\u0441\u0442\u0438\u043b\u0438\u044f \u2014 \u041b\u0430-\u041c\u0430\u043d\u0447\u0430\"",
+            "property":"name:rus_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u041a\u0430\u0441\u0442\u0438\u043b\u0438\u044f-\u041b\u0430-\u041c\u0430\u043d\u0447\u0430', language='rus', privateuse='preferred'): \"\u041a\u0430\u0441\u0442\u0438\u043b\u0438\u044f-\u041b\u0430-\u041c\u0430\u043d\u0447\u0430\"",
+            "property":"name:rus_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u041a\u0430\u0441\u0442\u0438\u043b\u044c\u044f-\u041b\u0430-\u041c\u0430\u043d\u0447\u0430', language='tat', privateuse='preferred'): \"\u041a\u0430\u0441\u0442\u0438\u043b\u044c\u044f-\u041b\u0430-\u041c\u0430\u043d\u0447\u0430\"",
+            "property":"name:tat_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u041a\u0430\u0441\u0442\u0438\u043b\u0456\u044f \u2014 \u041b\u0430-\u041c\u0430\u043d\u0447\u0430', language='ukr', privateuse='preferred'): \"\u041a\u0430\u0441\u0442\u0438\u043b\u0456\u044f \u2014 \u041b\u0430-\u041c\u0430\u043d\u0447\u0430\"",
+            "property":"name:ukr_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u041a\u0430\u0441\u0442\u0438\u043b\u0456\u044f-\u041b\u0430-\u041c\u0430\u043d\u0447\u0430', language='ukr', privateuse='variant'): \"\u041a\u0430\u0441\u0442\u0438\u043b\u0456\u044f-\u041b\u0430-\u041c\u0430\u043d\u0447\u0430\"",
+            "property":"name:ukr_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u041a\u0430\u0441\u0442\u0438\u043b\u0458\u0430-\u041b\u0430 \u041c\u0430\u043d\u0447\u0430', language='mkd', privateuse='preferred'): \"\u041a\u0430\u0441\u0442\u0438\u043b\u0458\u0430-\u041b\u0430 \u041c\u0430\u043d\u0447\u0430\"",
+            "property":"name:mkd_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u041a\u0430\u0441\u0442\u0438\u0459\u0430-\u041b\u0430 \u041c\u0430\u043d\u0447\u0430', language='mkd', privateuse='variant'): \"\u041a\u0430\u0441\u0442\u0438\u0459\u0430-\u041b\u0430 \u041c\u0430\u043d\u0447\u0430\"",
+            "property":"name:mkd_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u041a\u0430\u0441\u0442\u0438\u0459\u0430-\u041b\u0430 \u041c\u0430\u043d\u0447\u0430', language='srp', privateuse='preferred'): \"\u041a\u0430\u0441\u0442\u0438\u0459\u0430-\u041b\u0430 \u041c\u0430\u043d\u0447\u0430\"",
+            "property":"name:srp_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u041a\u0430\u0441\u0442\u044b\u043b\u0456\u044f \u2014 \u041b\u0430-\u041c\u0430\u043d\u0447\u0430', language='bel', privateuse='preferred'): \"\u041a\u0430\u0441\u0442\u044b\u043b\u0456\u044f \u2014 \u041b\u0430-\u041c\u0430\u043d\u0447\u0430\"",
+            "property":"name:bel_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u053f\u0561\u057d\u057f\u056b\u056c\u056b\u0561-\u053c\u0561 \u0544\u0561\u0576\u0579\u0561', language='hye', privateuse='preferred'): \"\u053f\u0561\u057d\u057f\u056b\u056c\u056b\u0561-\u053c\u0561 \u0544\u0561\u0576\u0579\u0561\"",
+            "property":"name:hye_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u05e7\u05e1\u05d8\u05d9\u05dc\u05d9\u05d4-\u05dc\u05d4 \u05de\u05e0\u05e6'\u05d4', language='heb', privateuse='preferred'): \"\u05e7\u05e1\u05d8\u05d9\u05dc\u05d9\u05d4-\u05dc\u05d4 \u05de\u05e0\u05e6'\u05d4\"",
+            "property":"name:heb_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u0642\u0634\u062a\u0627\u0644\u0629-\u0644\u0627 \u0645\u0627\u0646\u062a\u0634\u0627', language='ara', privateuse='variant'): \"\u0642\u0634\u062a\u0627\u0644\u0629-\u0644\u0627 \u0645\u0627\u0646\u062a\u0634\u0627\"",
+            "property":"name:ara_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u0643\u0627\u0633\u062a\u064a\u0627 \u0644\u0627 \u0645\u0627\u0646\u062a\u0634\u0627', language='arz', privateuse='preferred'): \"\u0643\u0627\u0633\u062a\u064a\u0627 \u0644\u0627 \u0645\u0627\u0646\u062a\u0634\u0627\"",
+            "property":"name:arz_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u06a9\u0627\u0633\u062a\u06cc\u0627-\u0644\u0627 \u0645\u0627\u0646\u0686\u0627', language='urd', privateuse='preferred'): \"\u06a9\u0627\u0633\u062a\u06cc\u0627-\u0644\u0627 \u0645\u0627\u0646\u0686\u0627\"",
+            "property":"name:urd_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u06a9\u0627\u0633\u062a\u06cc\u0627-\u0644\u0627\u0645\u0627\u0646\u0686\u0627', language='fas', privateuse='preferred'): \"\u06a9\u0627\u0633\u062a\u06cc\u0627-\u0644\u0627\u0645\u0627\u0646\u0686\u0627\"",
+            "property":"name:fas_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u06a9\u06cc\u0633\u062a\u0644\u0627 \u0644\u0627\u0645\u0627\u0646\u0686\u0627', language='pnb', privateuse='preferred'): \"\u06a9\u06cc\u0633\u062a\u0644\u0627 \u0644\u0627\u0645\u0627\u0646\u0686\u0627\"",
+            "property":"name:pnb_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u0915\u093e\u0938\u094d\u0924\u093f\u092f\u093e-\u0932\u093e \u092e\u093e\u0902\u091a\u093e', language='hin', privateuse='preferred'): \"\u0915\u093e\u0938\u094d\u0924\u093f\u092f\u093e-\u0932\u093e \u092e\u093e\u0902\u091a\u093e\"",
+            "property":"name:hin_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u0915\u093e\u0938\u094d\u0924\u093f\u092f\u093e-\u0932\u093e \u092e\u093e\u0902\u091a\u093e', language='mar', privateuse='preferred'): \"\u0915\u093e\u0938\u094d\u0924\u093f\u092f\u093e-\u0932\u093e \u092e\u093e\u0902\u091a\u093e\"",
+            "property":"name:mar_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u0995\u09be\u09b8\u09cd\u09a4\u09bf\u0987\u09af\u09bc\u09be-\u09b2\u09be \u09ae\u09be\u099e\u09cd\u099a\u09be', language='ben', privateuse='preferred'): \"\u0995\u09be\u09b8\u09cd\u09a4\u09bf\u0987\u09af\u09bc\u09be-\u09b2\u09be \u09ae\u09be\u099e\u09cd\u099a\u09be\"",
+            "property":"name:ben_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u0e41\u0e04\u0e27\u0e49\u0e19\u0e01\u0e31\u0e2a\u0e15\u0e34\u0e22\u0e32-\u0e25\u0e32\u0e21\u0e31\u0e19\u0e0a\u0e32', language='tha', privateuse='variant'): \"\u0e41\u0e04\u0e27\u0e49\u0e19\u0e01\u0e31\u0e2a\u0e15\u0e34\u0e22\u0e32-\u0e25\u0e32\u0e21\u0e31\u0e19\u0e0a\u0e32\"",
+            "property":"name:tha_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u10d9\u10d0\u10e1\u10e2\u10d8\u10da\u10d8\u10d0-\u10da\u10d0 \u10db\u10d0\u10dc\u10e9\u10d0', language='kat', privateuse='preferred'): \"\u10d9\u10d0\u10e1\u10e2\u10d8\u10da\u10d8\u10d0-\u10da\u10d0 \u10db\u10d0\u10dc\u10e9\u10d0\"",
+            "property":"name:kat_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u30ab\u30b9\u30c6\u30a3\u30fc\u30ea\u30e3\u30fb\u30e9\u30fb\u30de\u30f3\u30c1\u30e3\u5dde', language='jpn', privateuse='preferred'): \"\u30ab\u30b9\u30c6\u30a3\u30fc\u30ea\u30e3\u30fb\u30e9\u30fb\u30de\u30f3\u30c1\u30e3\u5dde\"",
+            "property":"name:jpn_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u5361\u65af\u63d0\u4e9e-\u62c9\u66fc\u67e5', language='yue', privateuse='preferred'): \"\u5361\u65af\u63d0\u4e9e-\u62c9\u66fc\u67e5\"",
+            "property":"name:yue_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u5361\u65af\u8482\u5229\u4e9a-\u62c9\u66fc\u6070', language='wuu', privateuse='preferred'): \"\u5361\u65af\u8482\u5229\u4e9a-\u62c9\u66fc\u6070\"",
+            "property":"name:wuu_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\u5361\u65af\u8482\u5229\u4e9a-\u62c9\u66fc\u6070', language='zho', privateuse='preferred'): \"\u5361\u65af\u8482\u5229\u4e9a-\u62c9\u66fc\u6070\"",
+            "property":"name:zho_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227375, name='\uce74\uc2a4\ud2f0\uc57c\ub77c\ub9cc\ucc28 \uc9c0\ubc29', language='kor', privateuse='preferred'): \"\uce74\uc2a4\ud2f0\uc57c\ub77c\ub9cc\ucc28 \uc9c0\ubc29\"",
+            "property":"name:kor_x_preferred"
+        }
+    ],
     "mps:latitude":39.893136,
     "mps:longitude":-4.397037,
     "mz:hierarchy_label":1,
@@ -55,350 +493,29 @@
     "name:ara_x_preferred":[
         "\u0645\u0646\u0637\u0642\u0629 \u0643\u0627\u0633\u062a\u064a\u0627 \u0644\u0627 \u0645\u0627\u0646\u062a\u0634\u0627"
     ],
-    "name:ara_x_variant":[
-        "\u0642\u0634\u062a\u0627\u0644\u0629-\u0644\u0627 \u0645\u0627\u0646\u062a\u0634\u0627"
-    ],
-    "name:arg_x_preferred":[
-        "Castiella-La Mancha"
-    ],
-    "name:arz_x_preferred":[
-        "\u0643\u0627\u0633\u062a\u064a\u0627 \u0644\u0627 \u0645\u0627\u0646\u062a\u0634\u0627"
-    ],
-    "name:ast_x_preferred":[
-        "Castiella-La Mancha"
-    ],
-    "name:aze_x_preferred":[
-        "Kastiliya \u2013 La-Man\u00e7a"
-    ],
-    "name:bel_x_preferred":[
-        "\u041a\u0430\u0441\u0442\u044b\u043b\u0456\u044f \u2014 \u041b\u0430-\u041c\u0430\u043d\u0447\u0430"
-    ],
-    "name:ben_x_preferred":[
-        "\u0995\u09be\u09b8\u09cd\u09a4\u09bf\u0987\u09af\u09bc\u09be-\u09b2\u09be \u09ae\u09be\u099e\u09cd\u099a\u09be"
-    ],
-    "name:bos_x_preferred":[
-        "Castilla-La Mancha"
-    ],
-    "name:bre_x_preferred":[
-        "Kastilha-La Mancha"
-    ],
-    "name:bul_x_preferred":[
-        "\u041a\u0430\u0441\u0442\u0438\u043b\u0438\u044f - \u041b\u0430 \u041c\u0430\u043d\u0447\u0430"
-    ],
-    "name:cat_x_preferred":[
-        "Castella - la Manxa"
-    ],
-    "name:cat_x_variant":[
-        "Castella-la Manxa"
-    ],
-    "name:ceb_x_preferred":[
-        "Castilla-La Mancha"
-    ],
-    "name:ces_x_preferred":[
-        "Kastilie \u2013 La Mancha"
-    ],
-    "name:cor_x_preferred":[
-        "Kastil-La Mancha"
-    ],
-    "name:crh_x_preferred":[
-        "Kastiliya-La-Man\u00e7a"
-    ],
-    "name:cym_x_preferred":[
-        "Castilla-La Mancha"
-    ],
-    "name:dan_x_preferred":[
-        "Castilla-La Mancha"
-    ],
     "name:deu_x_preferred":[
         "Provinz Toledo"
-    ],
-    "name:deu_x_variant":[
-        "Autonome Gemeinschaft Kastilien-La Mancha",
-        "Kastilien-La Mancha"
-    ],
-    "name:diq_x_preferred":[
-        "Kastilya-La Mancha"
-    ],
-    "name:ell_x_preferred":[
-        "\u039a\u03b1\u03c3\u03c4\u03af\u03bb\u03bb\u03b7-\u039b\u03b1 \u039c\u03ac\u03bd\u03c4\u03c3\u03b1"
     ],
     "name:eng_x_preferred":[
         "Toledo"
     ],
     "name:eng_x_variant":[
-        "Province of Toledo",
-        "Castile-La Mancha"
-    ],
-    "name:epo_x_preferred":[
-        "Kastilio-Man\u0109o"
-    ],
-    "name:est_x_preferred":[
-        "Castilla\u2013La Mancha"
-    ],
-    "name:eus_x_preferred":[
-        "Gaztela-Mantxa"
-    ],
-    "name:ext_x_preferred":[
-        "Castilla-La Mancha"
-    ],
-    "name:fas_x_preferred":[
-        "\u06a9\u0627\u0633\u062a\u06cc\u0627-\u0644\u0627\u0645\u0627\u0646\u0686\u0627"
-    ],
-    "name:fin_x_preferred":[
-        "Kastilia- La Mancha"
-    ],
-    "name:fin_x_variant":[
-        "Kastilia-La Mancha"
+        "Province of Toledo"
     ],
     "name:fra_x_preferred":[
         "Province de Tol\u00e8de"
     ],
-    "name:fra_x_variant":[
-        "Castille-La Manche"
-    ],
-    "name:frp_x_preferred":[
-        "Castilye-La Mange"
-    ],
-    "name:frr_x_preferred":[
-        "Kastiilien-La Mancha"
-    ],
-    "name:fry_x_preferred":[
-        "Kastylje-La Mancha"
-    ],
-    "name:gla_x_preferred":[
-        "Castilla-La Mancha"
-    ],
-    "name:gle_x_preferred":[
-        "Castilla-La Mancha"
-    ],
-    "name:glg_x_preferred":[
-        "Castela-A Mancha"
-    ],
-    "name:hat_x_preferred":[
-        "Castille-La Manche"
-    ],
-    "name:heb_x_preferred":[
-        "\u05e7\u05e1\u05d8\u05d9\u05dc\u05d9\u05d4-\u05dc\u05d4 \u05de\u05e0\u05e6'\u05d4"
-    ],
-    "name:hin_x_preferred":[
-        "\u0915\u093e\u0938\u094d\u0924\u093f\u092f\u093e-\u0932\u093e \u092e\u093e\u0902\u091a\u093e"
-    ],
-    "name:hrv_x_preferred":[
-        "Kastilja-La Mancha"
-    ],
     "name:hun_x_preferred":[
         "Toledo"
     ],
-    "name:hun_x_variant":[
-        "Kaszt\u00edlia-La Mancha"
-    ],
-    "name:hye_x_preferred":[
-        "\u053f\u0561\u057d\u057f\u056b\u056c\u056b\u0561-\u053c\u0561 \u0544\u0561\u0576\u0579\u0561"
-    ],
-    "name:ido_x_preferred":[
-        "Kastilia-La Mancha"
-    ],
-    "name:ile_x_preferred":[
-        "Castilia-La Mancha"
-    ],
-    "name:ina_x_preferred":[
-        "Castilia-La Mancha"
-    ],
-    "name:ind_x_preferred":[
-        "Castilla-La Mancha"
-    ],
-    "name:isl_x_preferred":[
-        "Kastil\u00eda-La Mancha"
-    ],
-    "name:ita_x_preferred":[
-        "Castiglia-La Mancia"
-    ],
-    "name:jav_x_preferred":[
-        "Castile-La Mancha"
-    ],
     "name:jpn_x_preferred":[
         "\u30c8\u30ec\u30c9"
-    ],
-    "name:jpn_x_variant":[
-        "\u30ab\u30b9\u30c6\u30a3\u30fc\u30ea\u30e3\u30fb\u30e9\u30fb\u30de\u30f3\u30c1\u30e3\u5dde"
-    ],
-    "name:kat_x_preferred":[
-        "\u10d9\u10d0\u10e1\u10e2\u10d8\u10da\u10d8\u10d0-\u10da\u10d0 \u10db\u10d0\u10dc\u10e9\u10d0"
-    ],
-    "name:kaz_x_preferred":[
-        "\u041a\u0430\u0441\u0442\u0438\u043b\u0438\u044f \u2014 \u041b\u0430-\u041c\u0430\u043d\u0447\u0430"
-    ],
-    "name:kor_x_preferred":[
-        "\uce74\uc2a4\ud2f0\uc57c\ub77c\ub9cc\ucc28 \uc9c0\ubc29"
-    ],
-    "name:krj_x_preferred":[
-        "Kastilya-La Mancha"
-    ],
-    "name:lad_x_preferred":[
-        "Kastiya-La Mancha"
-    ],
-    "name:lat_x_preferred":[
-        "Castella-Manica"
-    ],
-    "name:lav_x_preferred":[
-        "Kast\u012blija-Laman\u010da"
-    ],
-    "name:lfn_x_preferred":[
-        "Castilia-La Manga"
-    ],
-    "name:lim_x_preferred":[
-        "Castili\u00eb-La Mancha"
-    ],
-    "name:lit_x_preferred":[
-        "Kastilija ir La Man\u010da"
-    ],
-    "name:lld_x_preferred":[
-        "Castilia\u2013La Mancha"
-    ],
-    "name:ltz_x_preferred":[
-        "Kastilien-La Mancha"
-    ],
-    "name:mar_x_preferred":[
-        "\u0915\u093e\u0938\u094d\u0924\u093f\u092f\u093e-\u0932\u093e \u092e\u093e\u0902\u091a\u093e"
-    ],
-    "name:mkd_x_preferred":[
-        "\u041a\u0430\u0441\u0442\u0438\u043b\u0458\u0430-\u041b\u0430 \u041c\u0430\u043d\u0447\u0430"
-    ],
-    "name:mkd_x_variant":[
-        "\u041a\u0430\u0441\u0442\u0438\u0459\u0430-\u041b\u0430 \u041c\u0430\u043d\u0447\u0430"
-    ],
-    "name:mlt_x_preferred":[
-        "Kastilja-La Mancha"
-    ],
-    "name:mon_x_preferred":[
-        "\u041a\u0430\u0441\u0442\u0438\u043b\u0438-\u041b\u0430 \u041c\u0430\u043d\u0447\u0430"
-    ],
-    "name:mri_x_preferred":[
-        "Castile-La Mancha"
-    ],
-    "name:msa_x_preferred":[
-        "Castile-La Mancha"
-    ],
-    "name:nah_x_preferred":[
-        "Castill\u0101n-La Mancha"
-    ],
-    "name:nan_x_preferred":[
-        "Castilla-La Mancha"
-    ],
-    "name:nld_x_preferred":[
-        "Castili\u00eb-La Mancha"
-    ],
-    "name:nno_x_preferred":[
-        "Castilla-La Mancha"
-    ],
-    "name:nob_x_preferred":[
-        "Castilla-La Mancha"
-    ],
-    "name:nov_x_preferred":[
-        "Castilla-La Mancha"
-    ],
-    "name:oci_x_preferred":[
-        "Castelha-La Mancha"
-    ],
-    "name:oss_x_preferred":[
-        "\u041a\u0430\u0441\u0442\u0438\u043b\u0438 \u2014 \u041b\u0430-\u041c\u0430\u043d\u0447\u00e6"
-    ],
-    "name:pms_x_preferred":[
-        "Castija-La Mancha"
-    ],
-    "name:pnb_x_preferred":[
-        "\u06a9\u06cc\u0633\u062a\u0644\u0627 \u0644\u0627\u0645\u0627\u0646\u0686\u0627"
-    ],
-    "name:pol_x_preferred":[
-        "Kastylia-La Mancha"
-    ],
-    "name:por_x_preferred":[
-        "Castela-Mancha"
-    ],
-    "name:que_x_preferred":[
-        "Kastilla Manchapas"
-    ],
-    "name:ron_x_preferred":[
-        "Castilia-La Mancha"
-    ],
-    "name:rus_x_preferred":[
-        "\u041a\u0430\u0441\u0442\u0438\u043b\u0438\u044f \u2014 \u041b\u0430-\u041c\u0430\u043d\u0447\u0430"
-    ],
-    "name:rus_x_variant":[
-        "\u041a\u0430\u0441\u0442\u0438\u043b\u0438\u044f-\u041b\u0430-\u041c\u0430\u043d\u0447\u0430"
-    ],
-    "name:scn_x_preferred":[
-        "Castigghia-La Mancia"
-    ],
-    "name:sco_x_preferred":[
-        "Castile-La Mancha"
-    ],
-    "name:slv_x_preferred":[
-        "Kategorija:Kastilja-Man\u010da"
     ],
     "name:spa_x_preferred":[
         "Toledo"
     ],
     "name:spa_x_variant":[
-        "Castilla-La Mancha",
         "Provincia de Toledo"
-    ],
-    "name:sqi_x_preferred":[
-        "Castilla-La Mancha"
-    ],
-    "name:srd_x_preferred":[
-        "Cast\u00ecllia-La Mancha"
-    ],
-    "name:srp_x_preferred":[
-        "\u041a\u0430\u0441\u0442\u0438\u0459\u0430-\u041b\u0430 \u041c\u0430\u043d\u0447\u0430"
-    ],
-    "name:swa_x_preferred":[
-        "Castilla\u2013La Mancha"
-    ],
-    "name:swe_x_preferred":[
-        "Kastilien-La Mancha"
-    ],
-    "name:tat_x_preferred":[
-        "\u041a\u0430\u0441\u0442\u0438\u043b\u044c\u044f-\u041b\u0430-\u041c\u0430\u043d\u0447\u0430"
-    ],
-    "name:tgl_x_preferred":[
-        "Castilla-La Mancha"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e41\u0e04\u0e27\u0e49\u0e19\u0e01\u0e31\u0e2a\u0e15\u0e34\u0e22\u0e32-\u0e25\u0e32\u0e21\u0e31\u0e19\u0e0a\u0e32"
-    ],
-    "name:tur_x_preferred":[
-        "Kastilya-La Mancha"
-    ],
-    "name:ukr_x_preferred":[
-        "\u041a\u0430\u0441\u0442\u0438\u043b\u0456\u044f \u2014 \u041b\u0430-\u041c\u0430\u043d\u0447\u0430"
-    ],
-    "name:ukr_x_variant":[
-        "\u041a\u0430\u0441\u0442\u0438\u043b\u0456\u044f-\u041b\u0430-\u041c\u0430\u043d\u0447\u0430"
-    ],
-    "name:urd_x_preferred":[
-        "\u06a9\u0627\u0633\u062a\u06cc\u0627-\u0644\u0627 \u0645\u0627\u0646\u0686\u0627"
-    ],
-    "name:uzb_x_preferred":[
-        "Castilla-La Mancha"
-    ],
-    "name:vec_x_preferred":[
-        "Casteja-La Man\u00e7a"
-    ],
-    "name:vie_x_preferred":[
-        "Castile-La Mancha"
-    ],
-    "name:war_x_preferred":[
-        "Castilla-La Mancha"
-    ],
-    "name:wuu_x_preferred":[
-        "\u5361\u65af\u8482\u5229\u4e9a-\u62c9\u66fc\u6070"
-    ],
-    "name:yue_x_preferred":[
-        "\u5361\u65af\u63d0\u4e9e-\u62c9\u66fc\u67e5"
-    ],
-    "name:zho_x_preferred":[
-        "\u5361\u65af\u8482\u5229\u4e9a-\u62c9\u66fc\u6070"
     ],
     "ne:abbrev":"",
     "ne:adm0_a3":"ESP",
@@ -534,7 +651,7 @@
         "eus",
         "ast"
     ],
-    "wof:lastmodified":1696737350,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toledo",
     "wof:parent_id":404227375,
     "wof:placetype":"region",

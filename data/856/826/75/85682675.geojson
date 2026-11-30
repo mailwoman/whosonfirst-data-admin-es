@@ -46,401 +46,528 @@
     "lbl:latitude":39.737721,
     "lbl:longitude":-6.140882,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Autonome Gemeinschaft Extremadura', language='deu', privateuse='variant'): \"Autonome Gemeinschaft Extremadura\"",
+            "property":"name:deu_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Communitate Autonome Extremadura', language='ina', privateuse='preferred'): \"Communitate Autonome Extremadura\"",
+            "property":"name:ina_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Ekstremadura', language='diq', privateuse='preferred'): \"Ekstremadura\"",
+            "property":"name:diq_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Ekstremadura', language='hrv', privateuse='preferred'): \"Ekstremadura\"",
+            "property":"name:hrv_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Ekstremadura', language='krj', privateuse='preferred'): \"Ekstremadura\"",
+            "property":"name:krj_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Ekstremadura', language='tur', privateuse='preferred'): \"Ekstremadura\"",
+            "property":"name:tur_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Ekstremaduro', language='epo', privateuse='preferred'): \"Ekstremaduro\"",
+            "property":"name:epo_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Ekstremaduura', language='frr', privateuse='preferred'): \"Ekstremaduura\"",
+            "property":"name:frr_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Ekstremad\u00fbra', language='fry', privateuse='variant'): \"Ekstremad\u00fbra\"",
+            "property":"name:fry_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadoure', language='wln', privateuse='preferred'): \"Estremadoure\"",
+            "property":"name:wln_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadur', language='vep', privateuse='preferred'): \"Estremadur\"",
+            "property":"name:vep_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadura', language='arg', privateuse='preferred'): \"Estremadura\"",
+            "property":"name:arg_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadura', language='ast', privateuse='preferred'): \"Estremadura\"",
+            "property":"name:ast_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadura', language='aze', privateuse='preferred'): \"Estremadura\"",
+            "property":"name:aze_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadura', language='bre', privateuse='preferred'): \"Estremadura\"",
+            "property":"name:bre_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadura', language='crh', privateuse='preferred'): \"Estremadura\"",
+            "property":"name:crh_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadura', language='glg', privateuse='preferred'): \"Estremadura\"",
+            "property":"name:glg_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadura', language='ita', privateuse='preferred'): \"Estremadura\"",
+            "property":"name:ita_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadura', language='lad', privateuse='preferred'): \"Estremadura\"",
+            "property":"name:lad_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadura', language='lav', privateuse='preferred'): \"Estremadura\"",
+            "property":"name:lav_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadura', language='lfn', privateuse='preferred'): \"Estremadura\"",
+            "property":"name:lfn_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadura', language='pms', privateuse='preferred'): \"Estremadura\"",
+            "property":"name:pms_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadura', language='pol', privateuse='preferred'): \"Estremadura\"",
+            "property":"name:pol_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadura', language='por', privateuse='preferred'): \"Estremadura\"",
+            "property":"name:por_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadura', language='scn', privateuse='preferred'): \"Estremadura\"",
+            "property":"name:scn_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadura', language='vec', privateuse='preferred'): \"Estremadura\"",
+            "property":"name:vec_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremadure', language='hat', privateuse='preferred'): \"Estremadure\"",
+            "property":"name:hat_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estremad\u016bra', language='lit', privateuse='preferred'): \"Estremad\u016bra\"",
+            "property":"name:lit_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estrema\u00fara', language='ext', privateuse='preferred'): \"Estrema\u00fara\"",
+            "property":"name:ext_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Estr\u00e9madure', language='fra', privateuse='preferred'): \"Estr\u00e9madure\"",
+            "property":"name:fra_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='afr', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:afr_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='bos', privateuse='variant'): \"Extremadura\"",
+            "property":"name:bos_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='cat', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:cat_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='ceb', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:ceb_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='ces', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:ces_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='cor', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:cor_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='cym', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:cym_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='dan', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:dan_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='deu', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:deu_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='eng', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='est', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:est_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='eus', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:eus_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='fin', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:fin_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='gla', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:gla_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='gle', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:gle_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='grn', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:grn_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='hun', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:hun_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='ido', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:ido_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='ile', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:ile_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='ind', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:ind_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='lat', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:lat_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='lim', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:lim_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='lld', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:lld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='ltz', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:ltz_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='mlt', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:mlt_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='mri', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:mri_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='msa', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:msa_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='nah', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:nah_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='nld', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:nld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='nno', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:nno_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='nob', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:nob_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='nov', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:nov_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='oci', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:oci_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='ron', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:ron_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='sco', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:sco_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='slk', privateuse='variant'): \"Extremadura\"",
+            "property":"name:slk_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='slv', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:slv_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='spa', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:spa_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='sqi', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:sqi_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='stq', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:stq_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='swa', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:swa_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='swe', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:swe_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='tgl', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:tgl_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='uzb', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:uzb_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='vie', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:vie_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremadura', language='war', privateuse='preferred'): \"Extremadura\"",
+            "property":"name:war_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Extremad\u00fara', language='isl', privateuse='preferred'): \"Extremad\u00fara\"",
+            "property":"name:isl_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Ikstrimadura', language='que', privateuse='preferred'): \"Ikstrimadura\"",
+            "property":"name:que_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Istremadura', language='srd', privateuse='preferred'): \"Istremadura\"",
+            "property":"name:srd_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='Stremadura', language='mwl', privateuse='preferred'): \"Stremadura\"",
+            "property":"name:mwl_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='ma Ekematula', language='tok', privateuse='preferred'): \"ma Ekematula\"",
+            "property":"name:tok_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u00c8str\u00e8madura', language='frp', privateuse='preferred'): \"\u00c8str\u00e8madura\"",
+            "property":"name:frp_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u0395\u03be\u03c4\u03c1\u03b5\u03bc\u03b1\u03b4\u03bf\u03cd\u03c1\u03b1', language='ell', privateuse='preferred'): \"\u0395\u03be\u03c4\u03c1\u03b5\u03bc\u03b1\u03b4\u03bf\u03cd\u03c1\u03b1\"",
+            "property":"name:ell_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u0415\u043a\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430', language='mkd', privateuse='preferred'): \"\u0415\u043a\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430\"",
+            "property":"name:mkd_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u0415\u043a\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430', language='srp', privateuse='preferred'): \"\u0415\u043a\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430\"",
+            "property":"name:srp_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u0415\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430', language='bul', privateuse='preferred'): \"\u0415\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430\"",
+            "property":"name:bul_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u0415\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430', language='ukr', privateuse='preferred'): \"\u0415\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430\"",
+            "property":"name:ukr_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u00e6', language='oss', privateuse='preferred'): \"\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u00e6\"",
+            "property":"name:oss_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430', language='kaz', privateuse='preferred'): \"\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430\"",
+            "property":"name:kaz_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430', language='mon', privateuse='preferred'): \"\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430\"",
+            "property":"name:mon_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430', language='rus', privateuse='preferred'): \"\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430\"",
+            "property":"name:rus_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430', language='tat', privateuse='preferred'): \"\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430\"",
+            "property":"name:tat_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0443\u0440\u0430', language='kir', privateuse='preferred'): \"\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0443\u0440\u0430\"",
+            "property":"name:kir_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u042d\u0441\u0442\u0440\u044d\u043c\u0430\u0434\u0443\u0440\u0430', language='bel', privateuse='preferred'): \"\u042d\u0441\u0442\u0440\u044d\u043c\u0430\u0434\u0443\u0440\u0430\"",
+            "property":"name:bel_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u042d\u0441\u0442\u0440\u044d\u043c\u0430\u0434\u0443\u0440\u0430', language='mdf', privateuse='preferred'): \"\u042d\u0441\u0442\u0440\u044d\u043c\u0430\u0434\u0443\u0440\u0430\"",
+            "property":"name:mdf_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u0537\u057d\u057f\u0580\u0565\u0574\u0561\u0564\u0578\u0582\u0580\u0561', language='hye', privateuse='preferred'): \"\u0537\u057d\u057f\u0580\u0565\u0574\u0561\u0564\u0578\u0582\u0580\u0561\"",
+            "property":"name:hye_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u05d0\u05e7\u05e1\u05d8\u05e8\u05de\u05d3\u05d5\u05e8\u05d4', language='heb', privateuse='preferred'): \"\u05d0\u05e7\u05e1\u05d8\u05e8\u05de\u05d3\u05d5\u05e8\u05d4\"",
+            "property":"name:heb_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u0625\u0643\u0633\u062a\u0631\u064a\u0645\u0627\u062f\u0648\u0631\u0627', language='ara', privateuse='preferred'): \"\u0625\u0643\u0633\u062a\u0631\u064a\u0645\u0627\u062f\u0648\u0631\u0627\"",
+            "property":"name:ara_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u0627\u0643\u0633\u062a\u0631\u064a\u0645\u0627\u062f\u0648\u0631\u0627', language='arz', privateuse='preferred'): \"\u0627\u0643\u0633\u062a\u0631\u064a\u0645\u0627\u062f\u0648\u0631\u0627\"",
+            "property":"name:arz_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u0627\u06a9\u0633\u062a\u0631\u0645\u0627\u062f\u0648\u0631\u0627', language='fas', privateuse='preferred'): \"\u0627\u06a9\u0633\u062a\u0631\u0645\u0627\u062f\u0648\u0631\u0627\"",
+            "property":"name:fas_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u0627\u06a9\u0633\u062a\u0631\u0645\u0627\u062f\u0648\u0631\u0627', language='mzn', privateuse='preferred'): \"\u0627\u06a9\u0633\u062a\u0631\u0645\u0627\u062f\u0648\u0631\u0627\"",
+            "property":"name:mzn_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u0627\u06a9\u0633\u062a\u0631\u06cc\u0645\u0627\u062f\u0648\u0631\u0627', language='urd', privateuse='preferred'): \"\u0627\u06a9\u0633\u062a\u0631\u06cc\u0645\u0627\u062f\u0648\u0631\u0627\"",
+            "property":"name:urd_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u0627\u06cc\u06a9\u0633\u0679\u0631\u06cc\u0645\u0627\u0688\u0648\u0631\u0627', language='pnb', privateuse='preferred'): \"\u0627\u06cc\u06a9\u0633\u0679\u0631\u06cc\u0645\u0627\u0688\u0648\u0631\u0627\"",
+            "property":"name:pnb_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u090f\u0915\u094d\u0938\u0924\u094d\u0930\u0947\u092e\u0947\u0926\u094d\u092f\u0941\u0930\u093e', language='hin', privateuse='preferred'): \"\u090f\u0915\u094d\u0938\u0924\u094d\u0930\u0947\u092e\u0947\u0926\u094d\u092f\u0941\u0930\u093e\"",
+            "property":"name:hin_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u090f\u0938\u094d\u0924\u094d\u0930\u0947\u092e\u093e\u0926\u0941\u0930\u093e', language='mar', privateuse='preferred'): \"\u090f\u0938\u094d\u0924\u094d\u0930\u0947\u092e\u093e\u0926\u0941\u0930\u093e\"",
+            "property":"name:mar_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u098f\u0995\u09cd\u09b8\u09a4\u09cd\u09b0\u09c7\u09ae\u09be\u09a6\u09c1\u09b0\u09be', language='ben', privateuse='preferred'): \"\u098f\u0995\u09cd\u09b8\u09a4\u09cd\u09b0\u09c7\u09ae\u09be\u09a6\u09c1\u09b0\u09be\"",
+            "property":"name:ben_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u0e41\u0e04\u0e27\u0e49\u0e19\u0e40\u0e2d\u0e0b\u0e40\u0e15\u0e23\u0e21\u0e32\u0e14\u0e39\u0e23\u0e32', language='tha', privateuse='variant'): \"\u0e41\u0e04\u0e27\u0e49\u0e19\u0e40\u0e2d\u0e0b\u0e40\u0e15\u0e23\u0e21\u0e32\u0e14\u0e39\u0e23\u0e32\"",
+            "property":"name:tha_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u0ec1\u0e84\u0ea7\u0ec9\u0e99\u0ec1\u0ead\u0eaa\u0eb0\u0e95\u0eb0\u0ec0\u0ea3\u0ea1\u0eb2\u0e94\u0eb9', language='lao', privateuse='preferred'): \"\u0ec1\u0e84\u0ea7\u0ec9\u0e99\u0ec1\u0ead\u0eaa\u0eb0\u0e95\u0eb0\u0ec0\u0ea3\u0ea1\u0eb2\u0e94\u0eb9\"",
+            "property":"name:lao_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u10d4\u10e1\u10e2\u10e0\u10d4\u10db\u10d0\u10d3\u10e3\u10e0\u10d0', language='kat', privateuse='preferred'): \"\u10d4\u10e1\u10e2\u10e0\u10d4\u10db\u10d0\u10d3\u10e3\u10e0\u10d0\"",
+            "property":"name:kat_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u30a8\u30b9\u30c8\u30ec\u30de\u30c9\u30a5\u30fc\u30e9\u5dde', language='jpn', privateuse='preferred'): \"\u30a8\u30b9\u30c8\u30ec\u30de\u30c9\u30a5\u30fc\u30e9\u5dde\"",
+            "property":"name:jpn_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u57c3\u65af\u7279\u96f7\u99ac\u675c\u62c9', language='lzh', privateuse='preferred'): \"\u57c3\u65af\u7279\u96f7\u99ac\u675c\u62c9\"",
+            "property":"name:lzh_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u57c3\u65af\u7279\u96f7\u99ac\u675c\u62c9', language='wuu', privateuse='preferred'): \"\u57c3\u65af\u7279\u96f7\u99ac\u675c\u62c9\"",
+            "property":"name:wuu_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u57c3\u65af\u7279\u96f7\u9a6c\u675c\u62c9', language='zho', privateuse='preferred'): \"\u57c3\u65af\u7279\u96f7\u9a6c\u675c\u62c9\"",
+            "property":"name:zho_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\u6613\u65af\u7279\u91cc\u99ac\u675c\u62c9', language='yue', privateuse='preferred'): \"\u6613\u65af\u7279\u91cc\u99ac\u675c\u62c9\"",
+            "property":"name:yue_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=404227383, name='\uc5d0\uc2a4\ud2b8\ub808\ub9c8\ub450\ub77c \uc9c0\ubc29', language='kor', privateuse='preferred'): \"\uc5d0\uc2a4\ud2b8\ub808\ub9c8\ub450\ub77c \uc9c0\ubc29\"",
+            "property":"name:kor_x_preferred"
+        }
+    ],
     "mps:latitude":39.737721,
     "mps:longitude":-6.140882,
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:max_zoom":11.0,
     "mz:min_zoom":7.7,
-    "name:afr_x_preferred":[
-        "Extremadura"
-    ],
     "name:ara_x_preferred":[
         "\u0645\u0646\u0637\u0642\u0629 \u0625\u0643\u0633\u062a\u0640\u0631\u064a\u0645\u0627\u062f\u0648\u0631\u0627"
     ],
-    "name:ara_x_variant":[
-        "\u0625\u0643\u0633\u062a\u0631\u064a\u0645\u0627\u062f\u0648\u0631\u0627"
-    ],
     "name:arg_x_preferred":[
         "Cazeres"
-    ],
-    "name:arg_x_variant":[
-        "Estremadura"
-    ],
-    "name:arz_x_preferred":[
-        "\u0627\u0643\u0633\u062a\u0631\u064a\u0645\u0627\u062f\u0648\u0631\u0627"
-    ],
-    "name:ast_x_preferred":[
-        "Estremadura"
-    ],
-    "name:aze_x_preferred":[
-        "Estremadura"
-    ],
-    "name:bel_x_preferred":[
-        "\u042d\u0441\u0442\u0440\u044d\u043c\u0430\u0434\u0443\u0440\u0430"
-    ],
-    "name:ben_x_preferred":[
-        "\u098f\u0995\u09cd\u09b8\u09a4\u09cd\u09b0\u09c7\u09ae\u09be\u09a6\u09c1\u09b0\u09be"
-    ],
-    "name:bos_x_preferred":[
-        "Extremadura"
-    ],
-    "name:bre_x_preferred":[
-        "Estremadura"
-    ],
-    "name:bul_x_preferred":[
-        "\u0415\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430"
     ],
     "name:cat_x_preferred":[
         "C\u00e1ceres"
     ],
     "name:cat_x_variant":[
         "C\u00e0ceres",
-        "Prov\u00edncia de C\u00e0ceres",
-        "Extremadura"
+        "Prov\u00edncia de C\u00e0ceres"
     ],
     "name:ceb_x_preferred":[
         "C\u00e1ceres"
     ],
-    "name:ceb_x_variant":[
-        "Extremadura"
-    ],
-    "name:ces_x_preferred":[
-        "Extremadura"
-    ],
-    "name:cor_x_preferred":[
-        "Extremadura"
-    ],
-    "name:crh_x_preferred":[
-        "Estremadura"
-    ],
-    "name:cym_x_preferred":[
-        "Extremadura"
-    ],
-    "name:dan_x_preferred":[
-        "Extremadura"
-    ],
     "name:deu_x_preferred":[
         "C\u00e1ceres"
-    ],
-    "name:deu_x_variant":[
-        "Autonome Gemeinschaft Extremadura",
-        "Extremadura"
-    ],
-    "name:diq_x_preferred":[
-        "Ekstremadura"
-    ],
-    "name:ell_x_preferred":[
-        "\u0395\u03be\u03c4\u03c1\u03b5\u03bc\u03b1\u03b4\u03bf\u03cd\u03c1\u03b1"
     ],
     "name:eng_x_preferred":[
         "Caceres"
     ],
     "name:eng_x_variant":[
-        "Province of Caceres",
-        "Extremadura"
-    ],
-    "name:epo_x_preferred":[
-        "Ekstremaduro"
-    ],
-    "name:est_x_preferred":[
-        "Extremadura"
-    ],
-    "name:eus_x_preferred":[
-        "Extremadura"
-    ],
-    "name:ext_x_preferred":[
-        "Estrema\u00fara"
+        "Province of Caceres"
     ],
     "name:fas_x_preferred":[
         "\u06a9\u0627\u0633\u0631\u0633"
-    ],
-    "name:fas_x_variant":[
-        "\u0627\u06a9\u0633\u062a\u0631\u0645\u0627\u062f\u0648\u0631\u0627"
-    ],
-    "name:fin_x_preferred":[
-        "Extremadura"
     ],
     "name:fra_x_preferred":[
         "C\u00e1ceres"
     ],
     "name:fra_x_variant":[
-        "Caceres",
-        "Estr\u00e9madure"
-    ],
-    "name:frp_x_preferred":[
-        "\u00c8str\u00e8madura"
-    ],
-    "name:frr_x_preferred":[
-        "Ekstremaduura"
-    ],
-    "name:fry_x_preferred":[
-        "Ekstremad\u00fbra"
-    ],
-    "name:gla_x_preferred":[
-        "Extremadura"
-    ],
-    "name:gle_x_preferred":[
-        "Extremadura"
+        "Caceres"
     ],
     "name:glg_x_preferred":[
         "C\u00e1ceres"
     ],
-    "name:glg_x_variant":[
-        "Estremadura"
-    ],
-    "name:grn_x_preferred":[
-        "Extremadura"
-    ],
-    "name:hat_x_preferred":[
-        "Estremadure"
-    ],
-    "name:heb_x_preferred":[
-        "\u05d0\u05e7\u05e1\u05d8\u05e8\u05de\u05d3\u05d5\u05e8\u05d4"
-    ],
-    "name:hin_x_preferred":[
-        "\u090f\u0915\u094d\u0938\u0924\u094d\u0930\u0947\u092e\u0947\u0926\u094d\u092f\u0941\u0930\u093e"
-    ],
     "name:hrv_x_preferred":[
         "C\u00e1ceres"
-    ],
-    "name:hrv_x_variant":[
-        "Ekstremadura"
-    ],
-    "name:hun_x_preferred":[
-        "Extremadura"
     ],
     "name:hye_x_preferred":[
         "\u053f\u0561\u057d\u0565\u0580\u0565\u057d"
     ],
-    "name:hye_x_variant":[
-        "\u0537\u057d\u057f\u0580\u0565\u0574\u0561\u0564\u0578\u0582\u0580\u0561"
-    ],
-    "name:ido_x_preferred":[
-        "Extremadura"
-    ],
-    "name:ile_x_preferred":[
-        "Extremadura"
-    ],
-    "name:ina_x_preferred":[
-        "Communitate Autonome Extremadura"
-    ],
-    "name:ind_x_preferred":[
-        "Extremadura"
-    ],
-    "name:isl_x_preferred":[
-        "Extremad\u00fara"
-    ],
     "name:ita_x_preferred":[
         "C\u00e1ceres"
     ],
-    "name:ita_x_variant":[
-        "Estremadura"
-    ],
     "name:jpn_x_preferred":[
         "\u30ab\u30bb\u30ec\u30b9"
-    ],
-    "name:jpn_x_variant":[
-        "\u30a8\u30b9\u30c8\u30ec\u30de\u30c9\u30a5\u30fc\u30e9\u5dde"
-    ],
-    "name:kat_x_preferred":[
-        "\u10d4\u10e1\u10e2\u10e0\u10d4\u10db\u10d0\u10d3\u10e3\u10e0\u10d0"
-    ],
-    "name:kaz_x_preferred":[
-        "\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430"
-    ],
-    "name:kir_x_preferred":[
-        "\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0443\u0440\u0430"
-    ],
-    "name:kor_x_preferred":[
-        "\uc5d0\uc2a4\ud2b8\ub808\ub9c8\ub450\ub77c \uc9c0\ubc29"
-    ],
-    "name:krj_x_preferred":[
-        "Ekstremadura"
-    ],
-    "name:lad_x_preferred":[
-        "Estremadura"
-    ],
-    "name:lao_x_preferred":[
-        "\u0ec1\u0e84\u0ea7\u0ec9\u0e99\u0ec1\u0ead\u0eaa\u0eb0\u0e95\u0eb0\u0ec0\u0ea3\u0ea1\u0eb2\u0e94\u0eb9"
-    ],
-    "name:lat_x_preferred":[
-        "Extremadura"
-    ],
-    "name:lav_x_preferred":[
-        "Estremadura"
-    ],
-    "name:lfn_x_preferred":[
-        "Estremadura"
-    ],
-    "name:lim_x_preferred":[
-        "Extremadura"
-    ],
-    "name:lit_x_preferred":[
-        "Estremad\u016bra"
-    ],
-    "name:lld_x_preferred":[
-        "Extremadura"
-    ],
-    "name:ltz_x_preferred":[
-        "Extremadura"
-    ],
-    "name:lzh_x_preferred":[
-        "\u57c3\u65af\u7279\u96f7\u99ac\u675c\u62c9"
-    ],
-    "name:mar_x_preferred":[
-        "\u090f\u0938\u094d\u0924\u094d\u0930\u0947\u092e\u093e\u0926\u0941\u0930\u093e"
-    ],
-    "name:mdf_x_preferred":[
-        "\u042d\u0441\u0442\u0440\u044d\u043c\u0430\u0434\u0443\u0440\u0430"
-    ],
-    "name:mkd_x_preferred":[
-        "\u0415\u043a\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430"
-    ],
-    "name:mlt_x_preferred":[
-        "Extremadura"
-    ],
-    "name:mon_x_preferred":[
-        "\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430"
-    ],
-    "name:mri_x_preferred":[
-        "Extremadura"
-    ],
-    "name:msa_x_preferred":[
-        "Extremadura"
-    ],
-    "name:mwl_x_preferred":[
-        "Stremadura"
-    ],
-    "name:mzn_x_preferred":[
-        "\u0627\u06a9\u0633\u062a\u0631\u0645\u0627\u062f\u0648\u0631\u0627"
-    ],
-    "name:nah_x_preferred":[
-        "Extremadura"
-    ],
-    "name:nld_x_preferred":[
-        "Extremadura"
-    ],
-    "name:nno_x_preferred":[
-        "Extremadura"
-    ],
-    "name:nob_x_preferred":[
-        "Extremadura"
-    ],
-    "name:nov_x_preferred":[
-        "Extremadura"
-    ],
-    "name:oci_x_preferred":[
-        "Extremadura"
-    ],
-    "name:oss_x_preferred":[
-        "\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u00e6"
-    ],
-    "name:pms_x_preferred":[
-        "Estremadura"
-    ],
-    "name:pnb_x_preferred":[
-        "\u0627\u06cc\u06a9\u0633\u0679\u0631\u06cc\u0645\u0627\u0688\u0648\u0631\u0627"
-    ],
-    "name:pol_x_preferred":[
-        "Estremadura"
-    ],
-    "name:por_x_preferred":[
-        "Estremadura"
-    ],
-    "name:que_x_preferred":[
-        "Ikstrimadura"
-    ],
-    "name:ron_x_preferred":[
-        "Extremadura"
-    ],
-    "name:rus_x_preferred":[
-        "\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430"
-    ],
-    "name:scn_x_preferred":[
-        "Estremadura"
-    ],
-    "name:sco_x_preferred":[
-        "Extremadura"
-    ],
-    "name:slk_x_preferred":[
-        "Extremadura"
-    ],
-    "name:slv_x_preferred":[
-        "Extremadura"
     ],
     "name:spa_x_preferred":[
         "C\u00e1ceres"
     ],
     "name:spa_x_variant":[
-        "Provincia de C\u00e1ceres",
-        "Extremadura"
-    ],
-    "name:sqi_x_preferred":[
-        "Extremadura"
-    ],
-    "name:srd_x_preferred":[
-        "Istremadura"
-    ],
-    "name:srp_x_preferred":[
-        "\u0415\u043a\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430"
-    ],
-    "name:stq_x_preferred":[
-        "Extremadura"
-    ],
-    "name:swa_x_preferred":[
-        "Extremadura"
-    ],
-    "name:swe_x_preferred":[
-        "Extremadura"
-    ],
-    "name:tat_x_preferred":[
-        "\u042d\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430"
-    ],
-    "name:tgl_x_preferred":[
-        "Extremadura"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e41\u0e04\u0e27\u0e49\u0e19\u0e40\u0e2d\u0e0b\u0e40\u0e15\u0e23\u0e21\u0e32\u0e14\u0e39\u0e23\u0e32"
-    ],
-    "name:tok_x_preferred":[
-        "ma Ekematula"
-    ],
-    "name:tur_x_preferred":[
-        "Ekstremadura"
-    ],
-    "name:ukr_x_preferred":[
-        "\u0415\u0441\u0442\u0440\u0435\u043c\u0430\u0434\u0443\u0440\u0430"
-    ],
-    "name:urd_x_preferred":[
-        "\u0627\u06a9\u0633\u062a\u0631\u06cc\u0645\u0627\u062f\u0648\u0631\u0627"
-    ],
-    "name:uzb_x_preferred":[
-        "Extremadura"
-    ],
-    "name:vec_x_preferred":[
-        "Estremadura"
-    ],
-    "name:vep_x_preferred":[
-        "Estremadur"
-    ],
-    "name:vie_x_preferred":[
-        "Extremadura"
-    ],
-    "name:war_x_preferred":[
-        "Extremadura"
-    ],
-    "name:wln_x_preferred":[
-        "Estremadoure"
-    ],
-    "name:wuu_x_preferred":[
-        "\u57c3\u65af\u7279\u96f7\u99ac\u675c\u62c9"
-    ],
-    "name:yue_x_preferred":[
-        "\u6613\u65af\u7279\u91cc\u99ac\u675c\u62c9"
-    ],
-    "name:zho_x_preferred":[
-        "\u57c3\u65af\u7279\u96f7\u9a6c\u675c\u62c9"
+        "Provincia de C\u00e1ceres"
     ],
     "ne:abbrev":"",
     "ne:adm0_a3":"ESP",
@@ -576,7 +703,7 @@
         "eus",
         "ast"
     ],
-    "wof:lastmodified":1696640915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caceres",
     "wof:parent_id":404227383,
     "wof:placetype":"region",

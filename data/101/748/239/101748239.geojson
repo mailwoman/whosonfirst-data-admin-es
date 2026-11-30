@@ -30,6 +30,13 @@
     "lbl:longitude":-0.466962,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2510279: \"Torrent\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2510279"
+        }
+    ],
     "mps:latitude":39.436186,
     "mps:longitude":-0.466962,
     "mz:hierarchy_label":1,
@@ -223,7 +230,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"0844107e-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":3107746,
+        "gn:id":2510279,
         "gp:id":775823,
         "qs_pg:id":180646,
         "wd:id":"Q161945"
@@ -255,7 +262,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1706239510,
+    "wof:lastmodified":1796066469,
     "wof:name":"Torrent",
     "wof:parent_id":404345347,
     "wof:placetype":"locality",

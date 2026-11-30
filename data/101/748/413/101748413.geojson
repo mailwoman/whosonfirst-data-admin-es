@@ -30,6 +30,13 @@
     "lbl:longitude":-8.540282,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3109642: \"Santiago de Compostela\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3109642"
+        }
+    ],
     "mps:latitude":42.883508,
     "mps:longitude":-8.540282,
     "mz:hierarchy_label":1,
@@ -591,7 +598,7 @@
         "dbp:id":"Santiago_de_Compostela",
         "fb:id":"en.santiago_de_compostela",
         "fct:id":"0842a220-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":3109649,
+        "gn:id":3109642,
         "gp:id":773988,
         "nyt:id":"N7244882013781214211",
         "qs_pg:id":38679,
@@ -624,7 +631,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1706239510,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santiago de Compostela",
     "wof:parent_id":404333983,
     "wof:placetype":"locality",

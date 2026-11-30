@@ -15,6 +15,12 @@
     "lbl:longitude":-5.577024,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101748389 name=leon details language=san privateuse=preferred: \"'leon details' is a junk string stored as a Sanskrit name.\"",
+            "property":"name:san_x_preferred"
+        }
+    ],
     "mps:latitude":42.59706,
     "mps:longitude":-5.577024,
     "mz:hierarchy_label":1,
@@ -241,9 +247,6 @@
     "name:rus_x_preferred":[
         "\u041b\u0435\u043e\u043d"
     ],
-    "name:san_x_preferred":[
-        "leon details"
-    ],
     "name:san_x_variant":[
         "\u0932\u0940\u0913\u0902"
     ],
@@ -464,7 +467,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1690877509,
+    "wof:lastmodified":1796066469,
     "wof:name":"Le\u00f3n",
     "wof:parent_id":404337317,
     "wof:placetype":"locality",

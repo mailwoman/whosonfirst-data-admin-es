@@ -30,6 +30,13 @@
     "lbl:longitude":-3.023342,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3113082: \"Portugalete\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3113082"
+        }
+    ],
     "mps:latitude":43.319398,
     "mps:longitude":-3.023342,
     "mz:hierarchy_label":1,
@@ -234,7 +241,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"084002fe-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":3113083,
+        "gn:id":3113082,
         "gp:id":770580,
         "loc:id":"n86028472",
         "qs_pg:id":459021,
@@ -274,7 +281,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1706239511,
+    "wof:lastmodified":1796066469,
     "wof:name":"Portugalete",
     "wof:parent_id":404346079,
     "wof:placetype":"locality",
