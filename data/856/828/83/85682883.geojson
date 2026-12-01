@@ -591,10 +591,10 @@
         "gn:id":3104341,
         "gp:id":12602123,
         "hasc:id":"ES.CL",
-        "iso:code":"ES-CL",
-        "iso:id":"ES-CL",
+        "iso:code":"ES-ZA",
+        "iso:id":"ES-ZA",
         "unlc:id":"ES-ZA",
-        "wd:id":"Q5739"
+        "wd:id":"Q71113"
     },
     "wof:concordances_official":"esp-ine:code",
     "wof:concordances_official_alt":[
@@ -624,7 +624,7 @@
         "eus",
         "ast"
     ],
-    "wof:lastmodified":1796066469,
+    "wof:lastmodified":1796117942,
     "wof:name":"Zamora",
     "wof:parent_id":404227373,
     "wof:placetype":"region",
